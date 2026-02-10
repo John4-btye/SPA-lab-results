@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Wordly Dictionary SPA</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <h1>Wordly</h1>
+    <p>Search for definitions, pronunciation, and synonyms</p>
+  </header>
+
+  <main>
+    <!-- Search Form -->
+    <form id="search-form" aria-label="Dictionary search form">
+      <input
+        type="text"
+        id="search-input"
+        placeholder="Enter a word..."
+        aria-label="Search for a word"
+        required
+      />
+      <button type="submit">Search</button>
+    </form>
+
+    <!-- Results -->
+    <section id="results" aria-live="polite">
+      <p>Search for a word to see results.</p>
+    </section>
+  </main>
+
+  <!-- JavaScript -->
+  <script src="index.js"></script>
+</body>
+</html>
